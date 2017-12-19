@@ -10,5 +10,9 @@ Hiện nay có rất nhiều công ty thiết kế website bất động sản, 
 * Giá thành hợp lý
 * Giao diện đẹp chuyên nghiệp, trang quản trị dễ sử dụng
 * Hỗ trợ tối ưu Seo
+* Quy trình làm việc rõ ràng
+* Thời gian bàn giao nhanh từ 3 đến 5 ngày<br/>
 Xem các mẫu giao diện website bất động sản đẹp của công ty Zland: giao diện
-
+## Làm website bất động sản giá bao nhiêu?
+Tùy vào từng yêu cầu cụ thể của khách hàng và chức năng của web: web một dự án, nhiều dự án, web bán chung cư giá rẻ hay biệt thự, codotel... mà có giá cụ thể dao động từ 1.300.000đ đến 5.000.000đ<br/>
+Các bạn tham khảo bảng báo giá cụ thể tại đây:
