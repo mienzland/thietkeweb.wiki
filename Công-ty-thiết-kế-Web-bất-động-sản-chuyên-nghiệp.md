@@ -4,7 +4,7 @@ Ngày nay, việc [thiết kế web bất động sản đẹp](https://zland.vn
 Thực tế có đến 95% khách hàng tiếp cận thông tin về các dự án chung cư, nhà ở qua các trang web trước khi gọi đến cho nhân viên môi giới, như vậy nếu không thiết kế web bất động sản đồng nghĩa với việc nhân viên môi giới đã bỏ lỡ một số lượng lớn khách hàng tiềm năng.
 ![thiết kế website bất động sản đẹp](https://zland.vn/uploads/thiet-ke-website-bat-dong-san-3.png)
 Ngành bất động sản là ngành đầy cạnh tranh, khách hàng cũng là những người có tiền và sang trọng. Chính vì vậy việc thiết kế website BĐS uy tín, chuyên nghiệp sẽ tăng thêm độ tin cậy trong lòng khách hàng, đưa đến quyết định khách hàng sẽ nhấc máy mà gọi điện ngay cho mình chứ không phải người khác.
-1. Giao diện website bất động sản
+1. [Giao diện website bất động sản](https://zland.vn/giao-dien-web-bat-dong-san/)
 Khách hàng mục tiêu của bạn là ai? Họ thuộc phân khúc người có thu nhập trung bình hay nhiều tiền?
 Nếu khách hàng là người có thu nhập trung bình thì giao diện phản ánh sự thân thiện, gần gũi dễ gần.
 Còn nếu khách hàng là đại gia sang trọng, nhiều tiền thì giao diện thiết kế website BĐS cần sang trọng, hiện đại theo phong cách cổ điển. 
