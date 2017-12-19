@@ -3,4 +3,12 @@
 ## Những ai cần thiết kế website bất động sản?
 Bạn đang là nhân viên bán bất động sản, chủ đầu tư, sàn bất động sản hay bất cứ ai đang kinh doanh bất động sản đều cần phải có website để tăng năng lực canh tranh và tạo uy tín trong mắt khách hàng.
 ## Chọn công ty thiết kế website bất động sản ở đâu?
-Hiện nay có rất nhiều công ty thiết kế website bất động sản
+Hiện nay có rất nhiều công ty thiết kế website bất động sản, khi lựa chọn [công ty thiết kế bất động sản chuyên nghiệp](https://zland.vn) bạn cần chú ý những yếu tố sau:
+* Hô trợ nhiệt tình 24/7, bảo hành trọn đời
+* Thoải mái lựa chọn giao diện
+* Tốc độ truy cập nhanh, ổn định
+* Giá thành hợp lý
+* Giao diện đẹp chuyên nghiệp, trang quản trị dễ sử dụng
+* Hỗ trợ tối ưu Seo
+Xem các mẫu giao diện website bất động sản đẹp của công ty Zland: giao diện
+
