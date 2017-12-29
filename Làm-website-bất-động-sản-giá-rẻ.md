@@ -7,5 +7,5 @@ Website tại Zland thiết kế có 9 ưu điểm vượt trội hơn các sả
 * Quản trị dễ dàng: Zland xây dựng một hệ quản trị website dễ sử dụng, thân thiện dễ sử dụng, chỉ cần những thao tác click, tùy chọn đơn giản, tùy biến website không cần biết code. Bạn hoàn toàn làm chủ website trong một thời gian ngắn.
 * Chức năng tiện ích đầy đủ tối ưu: các chức năng pop-up form, form đăng ký, hotline đều có thể tùy chỉnh theo ý muốn, hotline có tính năng chạm gọi trên di động.
 * Hỗ trợ tối ưu Seo: website được xây dựng trên nền tảng ngôn ngữ PHP tốc độ load cực nhanh tải trang trước 3s, tối ưu Seo. Bạn có thể tùy chỉnh url, mô tả, thẻ rel canonical, hỗ trợ Seo trên các công cụ tìm kiếm cực tốt.
-* Giao diện chuyên nghiệp thân thiện:
+* Giao diện chuyên nghiệp thân thiện: mỗi mẫu giao diện lại có một phong cách thiết kế khác nhau tùy thuộc vào phân khúc chung cư
 
